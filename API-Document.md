@@ -64,3 +64,8 @@
 
 ### Return
 `List[Dict[str, str]]`: 博客列表。
+
+
+# Message
+
+获取Nogizaka46 Message APP中的信息。
