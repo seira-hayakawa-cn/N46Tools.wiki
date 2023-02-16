@@ -121,8 +121,35 @@ blog_info = Homepage.get_schedule()
 ### Return
 `Dict[str, Union[str, List[Dict[str, str]]]]`: 博客Dict。
 
+### Example
 
+#### Code
+```python
+from N46Tools import Homepage
 
+blog_info = Homepage.get_blog()
+```
+
+#### Result
+```json
+{
+  "count": "114514"
+  "data": [
+    {
+      "code": "114514",
+      "title": "...",
+      "date": "1919/08/10 19:00:00",
+      "text": "...",
+      "img": "https://www.nogizaka46.com/",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/114514?ima=1919",
+      "arti_code": "114514",
+      "artist_img": "https://www.nogizaka46.com/",
+      "name": "..."
+    },
+    ...more
+  ]
+}
+```
 
 
 ## get_member
