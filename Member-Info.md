@@ -2,7 +2,16 @@
 
 # Introduction
 
-在本项目中，每个成员都拥有一个`gomepage_id`用于查询官方网站中关于该成员的信息，同时拥有一个`message_id`用于查询Nogizaka46 Message APP中关于该成员的信息。
+在本项目中，每个成员都拥有一个`homepage_id`用于查询官方网站中关于该成员的信息，同时拥有一个`message_id`用于查询Nogizaka46 Message APP中关于该成员的信息。
+
+在本项目中，若想要得到某一个成员的相关信息，只需将API中的`member_name`参数指定为该成员的英文名即可。
+
+例如，若想获得早川圣来最近的博客数据，只需在`get_blog`方法中指定`member_name='seira hayakawa'`即可。
+```python
+from N46Tools import Homepage
+
+blog_info = Homepage.get_blog(member_name='seira hayakawa')
+```
 
 # Member Info (Brief)
 
