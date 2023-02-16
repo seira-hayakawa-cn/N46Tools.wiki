@@ -7,7 +7,7 @@
 
 获取官方网站中的相关信息。
 
-## API目录
+### API目录
 * [get_news](#get_news)
 * [get_schedule](#get_schedule)
 * [get_blog](#get_blog)
