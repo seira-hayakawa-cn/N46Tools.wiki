@@ -1,6 +1,7 @@
 介绍API相关信息。
 
 * [Homepage](#Homepage)
+* [Message](#Message)
 
 # Homepage
 
