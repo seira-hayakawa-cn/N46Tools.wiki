@@ -6,7 +6,7 @@
 
 # Get Member Info by English Name
 
-在本项目中，若想要得到某一个成员的相关信息，只需将API中的`member_name`参数指定为该成员的英文名即可。
+在本项目中，若想要得到某一个成员的相关信息，只需将API中的`member_name`参数指定为该成员的**英文名**即可。
 
 例如，若想获得早川圣来最近的博客数据，只需在`get_blog`方法中指定`member_name='seira hayakawa'`即可。
 ```python
