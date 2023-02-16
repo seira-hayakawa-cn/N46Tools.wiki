@@ -26,9 +26,36 @@
 |`count`|int|返回数量，默认为10|
 |`start`|int|起始下标，默认为0|
 
-
 ### Return
 `Dict[str, Union[str, List[Dict[str, str]]]]`: 新闻Dict。
+
+### Example
+
+
+```python
+from N46Tools import Homepage
+
+blog_info = Homepage.get_news()
+```
+
+#### Result
+```json
+{
+  "count": "114514"
+  "data": [
+    {
+      "code": "114514",
+      "title": "...",
+      "date": "1919/08/10 19:00:00",
+      "text": "...",
+      "cate": "other",
+      "link_url": "https://www.nogizaka46.com/s/n46/news/detail/114514?ima=1919&pri1=202302",
+      "arti_code": ""
+    },
+    ...more
+  ]
+}
+```
 
 
 ## get_schedule
