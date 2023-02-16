@@ -41,3 +41,9 @@ Return `List[Dict[str, str]]`: 日程列表。
 获取博客。
 
 Return `List[Dict[str, str]]`: 博客列表。
+
+## get_member
+
+获取成员信息列表。
+
+Return `List[Dict[str, str]]`: 博客列表。
