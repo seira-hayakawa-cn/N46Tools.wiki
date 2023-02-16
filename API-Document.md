@@ -94,7 +94,7 @@ blog_info = Homepage.get_schedule()
       "start_time": "08:00",
       "end_time": "10:00",
       "cate": "tv",
-      "link": "https://www.nogizaka46.com/s/n46/news/detail/114514?ima=1919&pri1=202302",
+      "link": "www.nogizaka46.com/s/n46/media/detail/114514?ima=1919&pri1=202302&wd00=2023&wd01=02&wd02=1",
       "arti_code": [
         ["1919"],
         ["810"]
