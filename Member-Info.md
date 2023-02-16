@@ -1,6 +1,8 @@
+本章将介绍本项目中关于成员信息的处理方式。
+
 # Introduction
 
-每个成员都拥有一个Homepage ID以及Message ID。
+在本项目中，每个成员都拥有一个Homepage ID用于查询官方网站中关于该成员的信息，同时拥有一个Message ID用于查询Nogizaka46 Message APP中关于该成员的信息。
 
 # Member Info (Brief)
 
