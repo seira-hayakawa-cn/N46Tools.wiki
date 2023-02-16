@@ -2,7 +2,7 @@
 
 # Introduction
 
-在本项目中，每个成员都拥有一个Homepage ID用于查询官方网站中关于该成员的信息，同时拥有一个Message ID用于查询Nogizaka46 Message APP中关于该成员的信息。
+在本项目中，每个成员都拥有一个`gomepage_id`用于查询官方网站中关于该成员的信息，同时拥有一个`message_id`用于查询Nogizaka46 Message APP中关于该成员的信息。
 
 # Member Info (Brief)
 
