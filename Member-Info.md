@@ -13,7 +13,9 @@ from N46Tools import Homepage
 blog_info = Homepage.get_blog(member_name='seira hayakawa')
 ```
 
-# Member Info (Brief)
+# Member Info Details
+
+以下是详细的成员信息对照表。
 
 |English Name|Japanese Name|Japanese Name (Kana)|Homepage ID|Message ID|Generation|
 |-----|-----|-----|-----|-----|-----|
