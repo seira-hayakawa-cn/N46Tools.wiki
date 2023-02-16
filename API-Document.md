@@ -1,13 +1,16 @@
 介绍API相关信息。
 
+* [Homepage](#Homepage)
+
 # Homepage
 
 获取官方网站中的相关信息。
 
-* [get_news](#get_news)
-* [get_schedule](#get_schedule)
-* [get_blog](#get_blog)
-* [get_member](#get_member)
+* API
+  * [get_news](#get_news)
+  * [get_schedule](#get_schedule)
+  * [get_blog](#get_blog)
+  * [get_member](#get_member)
 
 ## get_news
 
