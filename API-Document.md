@@ -31,7 +31,7 @@
 
 ### Example
 
-
+#### Code
 ```python
 from N46Tools import Homepage
 
@@ -72,6 +72,39 @@ blog_info = Homepage.get_news()
 ### Return
 `Dict[str, Union[str, List[Dict[str, Union[str, List[str]]]]]]`: 日程Dict。
 
+### Example
+
+#### Code
+```python
+from N46Tools import Homepage
+
+blog_info = Homepage.get_schedule()
+```
+
+#### Result
+```json
+{
+  "count": "6"
+  "data": [
+    {
+      "code": "114514",
+      "title": "...",
+      "date": "1919/08/10 19:00:00",
+      "text": "...",
+      "start_time": "08:00",
+      "end_time": "10:00",
+      "cate": "tv",
+      "link": "https://www.nogizaka46.com/s/n46/news/detail/114514?ima=1919&pri1=202302",
+      "arti_code": [
+        ["1919"],
+        ["810"]
+      ]
+    },
+    ...more
+  ]
+}
+```
+
 ## get_blog
 
 获取博客。
@@ -86,6 +119,10 @@ blog_info = Homepage.get_news()
 
 ### Return
 `Dict[str, Union[str, List[Dict[str, str]]]]`: 博客Dict。
+
+
+
+
 
 ## get_member
 
