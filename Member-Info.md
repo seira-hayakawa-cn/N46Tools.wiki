@@ -2,7 +2,9 @@
 
 # Introduction
 
-在本项目中，每个成员都拥有一个`homepage_id`用于查询官方网站中关于该成员的信息，同时拥有一个`message_id`用于查询Nogizaka46 Message APP中关于该成员的信息。
+每个成员都拥有一个`homepage_id`用于查询官方网站中关于该成员的信息，同时拥有一个`message_id`用于查询Nogizaka46 Message APP中关于该成员的信息。
+
+# Get Member Info by English Name
 
 在本项目中，若想要得到某一个成员的相关信息，只需将API中的`member_name`参数指定为该成员的英文名即可。
 
