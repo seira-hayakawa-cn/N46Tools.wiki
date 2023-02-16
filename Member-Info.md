@@ -1,5 +1,8 @@
+# Introduction
 
-## Member Info (Brief)
+每个成员都拥有一个Homepage ID以及Message ID。
+
+# Member Info (Brief)
 
 |English Name|Japanese Name|Japanese Name (Kana)|Homepage ID|Message ID|Generation|
 |-----|-----|-----|-----|-----|-----|
