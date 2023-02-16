@@ -12,6 +12,8 @@
   * [get_schedule](#get_schedule)
   * [get_blog](#get_blog)
   * [get_member](#get_member)
+  * [get_mobile_headlines](#get_mobile_headlines)
+  * [get_single_member_filter](#get_single_member_filter)
 
 ## get_news
 
@@ -27,7 +29,7 @@
 
 
 ### Return
-`List[Dict[str, str]]`: 新闻列表。
+`Dict[str, Union[str, List[Dict[str, str]]]]`: 新闻Dict。
 
 
 ## get_schedule
@@ -42,7 +44,7 @@
 |`category`|str|分类，共有10个分类: meet, live, goods, release, tv, radio, musical, book, web, others|
 
 ### Return
-`List[Dict[str, str]]`: 日程列表。
+`Dict[str, Union[str, List[Dict[str, Union[str, List[str]]]]]]`: 日程Dict。
 
 ## get_blog
 
@@ -57,7 +59,7 @@
 
 
 ### Return
-`List[Dict[str, str]]`: 博客列表。
+`Dict[str, Union[str, List[Dict[str, str]]]]`: 博客Dict。
 
 ## get_member
 
@@ -65,6 +67,20 @@
 
 ### Return
 `List[Dict[str, str]]`: 博客列表。
+
+## get_mobile_headlines
+
+获取Nogizaka46 Mobile的头条消息列表。
+
+### Return
+`List[Dict[str, str]]`: 博客列表。
+
+## get_single_member_filter
+
+获取每一张单曲的选拔成员列表与“福神”成员列表。
+
+### Return
+`Dict[str, Union[str, List[Dict[str, Union[str, List[List[str]]]]]]]`: 单曲Dict。
 
 
 # Message
